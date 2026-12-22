@@ -18,6 +18,7 @@ A minimal VS Code extension that runs the local `pkl` CLI against open PKL files
 - Validates `.pkl` files on save and as you edit
 - Runs `pkl eval <file>`
 - Maps PKL diagnostics into VS Code diagnostics
+- Displays lightweight inline error messages on offending lines out of the box (configurable via `pklValidator.inlineErrors`)
 
 ## Screenshots
 
@@ -25,9 +26,9 @@ A minimal VS Code extension that runs the local `pkl` CLI against open PKL files
 
 ![](./resources/screenshot2.png)
 
-## Recommended
+## Settings
 
-Install Error Lens (usernamehw.errorlens) for enhanced error highlighting
+- `pklValidator.inlineErrors` (default: `true`): Show PKL validation errors inline at the end of the offending line. Set to `false` if you prefer Problems-panel-only diagnostics or already use Error Lens.
 
 
 ## Usage
@@ -47,3 +48,4 @@ A `pkl` binary must be available on your PATH. If not, install `pkl` using `home
 ## Feature requests
 
 If you encounter an issue or want to see a feature, simply open an issue here on github. We'd love to hear from you.
+
